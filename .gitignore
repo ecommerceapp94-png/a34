@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+npm-debug.*
+*.log
+.DS_Store
+*.pem
+.env
+.env.local
+.vscode/
+.idea/

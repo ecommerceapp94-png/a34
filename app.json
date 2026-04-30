@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "KisanX Ultra Pro Max",
+    "slug": "kisanx-ultra-pro-max",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B3D2E"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.kisanx.ultrapromax" },
+    "android": { "package": "com.kisanx.ultrapromax" },
+    "web": { "bundler": "metro" }
+  }
+}
